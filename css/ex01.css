@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 35dvh;
+
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 20dvw;
+}
+
+input {
+    height: 40px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+button {
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+}
